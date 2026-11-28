@@ -1,0 +1,8 @@
+rule,rows
+readings,167932474
+f_duplicate,115453
+f_missing,5560
+f_negative,0
+f_extreme,13
+f_zero_day,719230
+f_off_grid,5560

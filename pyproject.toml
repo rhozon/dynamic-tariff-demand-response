@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dynamic-tariff-demand-response"
+version = "0.1.0"
+description = "Household response to a day-ahead dynamic electricity tariff (Low Carbon London, 2013): difference in differences with placebos, event study, causal forest, ML baselines and a price-event calendar optimised for a feeder peak."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Rodrigo Hermont Ozon" }]
+dependencies = ["numpy>=1.26", "pandas>=2.1", "duckdb>=1.0", "pyarrow>=14", "openpyxl>=3.1", "lightgbm>=4.0", "pulp>=2.8,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["dtr*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
